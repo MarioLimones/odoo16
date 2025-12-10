@@ -1,0 +1,21 @@
+# python
+__pycache__/
+*py[cod]
+*$py.class
+*.so
+.python
+*.egg-info/
+
+# Odoo
+filestore/
+sessions/
+*.log
+
+# Docker
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
